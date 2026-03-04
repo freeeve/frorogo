@@ -27,7 +27,4 @@ Builds the site, syncs to S3, and invalidates the CloudFront cache.
 
 ## Infrastructure
 
-- **S3** — static file hosting (`frorogo.org` bucket)
-- **CloudFront** — CDN with HTTPS (distribution `E1YUJTSVZOMTLD`)
-- **Route 53** — DNS for `frorogo.org` and `www.frorogo.org`
-- **ACM** — TLS certificate (us-east-1)
+Hosted on AWS (S3 + CloudFront + Route 53). Deployment requires AWS CLI credentials with access to the target account. See `deploy.sh` for details.
