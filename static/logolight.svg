@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 700 700">
+  <!-- Single-layer Cricut-friendly: no gradients/filters/opacity -->
+  <!-- Board: 19x19 intersections, step=30, from (80,80) to (620,620) -->
+
+  <!-- Outer border -->
+  <rect x="80" y="80" width="540" height="540"
+        fill="none" stroke="#111111" stroke-width="4"
+        stroke-linejoin="miter" stroke-linecap="square"/>
+
+  <!-- Grid -->
+  <g stroke="#111111" stroke-width="3" stroke-linecap="square" fill="none">
+    <!-- vertical -->
+    <line x1="80"  y1="80" x2="80"  y2="620"/>
+    <line x1="110" y1="80" x2="110" y2="620"/>
+    <line x1="140" y1="80" x2="140" y2="620"/>
+    <line x1="170" y1="80" x2="170" y2="620"/>
+    <line x1="200" y1="80" x2="200" y2="620"/>
+    <line x1="230" y1="80" x2="230" y2="620"/>
+    <line x1="260" y1="80" x2="260" y2="620"/>
+    <line x1="290" y1="80" x2="290" y2="620"/>
+    <line x1="320" y1="80" x2="320" y2="620"/>
+    <line x1="350" y1="80" x2="350" y2="620"/>
+    <line x1="380" y1="80" x2="380" y2="620"/>
+    <line x1="410" y1="80" x2="410" y2="620"/>
+    <line x1="440" y1="80" x2="440" y2="620"/>
+    <line x1="470" y1="80" x2="470" y2="620"/>
+    <line x1="500" y1="80" x2="500" y2="620"/>
+    <line x1="530" y1="80" x2="530" y2="620"/>
+    <line x1="560" y1="80" x2="560" y2="620"/>
+    <line x1="590" y1="80" x2="590" y2="620"/>
+    <line x1="620" y1="80" x2="620" y2="620"/>
+
+    <!-- horizontal -->
+    <line x1="80" y1="80"  x2="620" y2="80"/>
+    <line x1="80" y1="110" x2="620" y2="110"/>
+    <line x1="80" y1="140" x2="620" y2="140"/>
+    <line x1="80" y1="170" x2="620" y2="170"/>
+    <line x1="80" y1="200" x2="620" y2="200"/>
+    <line x1="80" y1="230" x2="620" y2="230"/>
+    <line x1="80" y1="260" x2="620" y2="260"/>
+    <line x1="80" y1="290" x2="620" y2="290"/>
+    <line x1="80" y1="320" x2="620" y2="320"/>
+    <line x1="80" y1="350" x2="620" y2="350"/>
+    <line x1="80" y1="380" x2="620" y2="380"/>
+    <line x1="80" y1="410" x2="620" y2="410"/>
+    <line x1="80" y1="440" x2="620" y2="440"/>
+    <line x1="80" y1="470" x2="620" y2="470"/>
+    <line x1="80" y1="500" x2="620" y2="500"/>
+    <line x1="80" y1="530" x2="620" y2="530"/>
+    <line x1="80" y1="560" x2="620" y2="560"/>
+    <line x1="80" y1="590" x2="620" y2="590"/>
+    <line x1="80" y1="620" x2="620" y2="620"/>
+  </g>
+
+  <!-- Stones -->
+  <g fill="#111111">
+    <!-- Helpers:
+         col -> x = 80 + 30*col
+         row -> y = 80 + 30*row
+    -->
+
+    <!-- ========================= -->
+    <!-- TOP: "FRO RO" (3x5 font) -->
+    <!-- rows 2..6, cols packed to exactly fill 19 cols -->
+    <!-- Layout:
+         F: cols 0-2
+         space col 3
+         R: cols 4-6
+         space col 7
+         O: cols 8-10
+         space col 11 (word gap)
+         R: cols 12-14
+         space col 15
+         O: cols 16-18
+    -->
+    <!-- ========================= -->
+
+    <!-- F pattern (3x5): ###, #.., ##., #.., #.. -->
+    <!-- row2 -->
+    <circle cx="80"  cy="140" r="13"/><circle cx="110" cy="140" r="13"/><circle cx="140" cy="140" r="13"/>
+    <!-- row3 -->
+    <circle cx="80"  cy="170" r="13"/>
+    <!-- row4 -->
+    <circle cx="80"  cy="200" r="13"/><circle cx="110" cy="200" r="13"/>
+    <!-- row5 -->
+    <circle cx="80"  cy="230" r="13"/>
+    <!-- row6 -->
+    <circle cx="80"  cy="260" r="13"/>
+
+    <!-- R pattern (3x5): ##., #.#, ##., #.#, #.# -->
+    <!-- starts col4 => x 200 -->
+    <!-- row2 -->
+    <circle cx="200" cy="140" r="13"/><circle cx="230" cy="140" r="13"/>
+    <!-- row3 -->
+    <circle cx="200" cy="170" r="13"/><circle cx="260" cy="170" r="13"/>
+    <!-- row4 -->
+    <circle cx="200" cy="200" r="13"/><circle cx="230" cy="200" r="13"/>
+    <!-- row5 -->
+    <circle cx="200" cy="230" r="13"/><circle cx="260" cy="230" r="13"/>
+    <!-- row6 -->
+    <circle cx="200" cy="260" r="13"/><circle cx="260" cy="260" r="13"/>
+
+    <!-- O pattern (3x5): ###, #.#, #.#, #.#, ### -->
+    <!-- starts col8 => x 320 -->
+    <!-- row2 -->
+    <circle cx="320" cy="140" r="13"/><circle cx="350" cy="140" r="13"/><circle cx="380" cy="140" r="13"/>
+    <!-- row3 -->
+    <circle cx="320" cy="170" r="13"/><circle cx="380" cy="170" r="13"/>
+    <!-- row4 -->
+    <circle cx="320" cy="200" r="13"/><circle cx="380" cy="200" r="13"/>
+    <!-- row5 -->
+    <circle cx="320" cy="230" r="13"/><circle cx="380" cy="230" r="13"/>
+    <!-- row6 -->
+    <circle cx="320" cy="260" r="13"/><circle cx="350" cy="260" r="13"/><circle cx="380" cy="260" r="13"/>
+
+    <!-- R again starts col12 => x 440 -->
+    <!-- row2 -->
+    <circle cx="440" cy="140" r="13"/><circle cx="470" cy="140" r="13"/>
+    <!-- row3 -->
+    <circle cx="440" cy="170" r="13"/><circle cx="500" cy="170" r="13"/>
+    <!-- row4 -->
+    <circle cx="440" cy="200" r="13"/><circle cx="470" cy="200" r="13"/>
+    <!-- row5 -->
+    <circle cx="440" cy="230" r="13"/><circle cx="500" cy="230" r="13"/>
+    <!-- row6 -->
+    <circle cx="440" cy="260" r="13"/><circle cx="500" cy="260" r="13"/>
+
+    <!-- O again starts col16 => x 560 -->
+    <!-- row2 -->
+    <circle cx="560" cy="140" r="13"/><circle cx="590" cy="140" r="13"/><circle cx="620" cy="140" r="13"/>
+    <!-- row3 -->
+    <circle cx="560" cy="170" r="13"/><circle cx="620" cy="170" r="13"/>
+    <!-- row4 -->
+    <circle cx="560" cy="200" r="13"/><circle cx="620" cy="200" r="13"/>
+    <!-- row5 -->
+    <circle cx="560" cy="230" r="13"/><circle cx="620" cy="230" r="13"/>
+    <!-- row6 -->
+    <circle cx="560" cy="260" r="13"/><circle cx="590" cy="260" r="13"/><circle cx="620" cy="260" r="13"/>
+
+    <!-- ========================= -->
+    <!-- BOTTOM: big "GO" (5x7 font) -->
+    <!-- centered: G at cols 4-8, O at cols 10-14, rows 11..17 -->
+    <!-- ========================= -->
+
+    <!-- G pattern (5x7):
+         #####,
+         #....,
+         #..##,
+         #...#,
+         #...#,
+         #...#,
+         #####
+    -->
+    <!-- row11 y=410 -->
+    <circle cx="200" cy="410" r="13"/><circle cx="230" cy="410" r="13"/><circle cx="260" cy="410" r="13"/><circle cx="290" cy="410" r="13"/><circle cx="320" cy="410" r="13"/>
+    <!-- row12 y=440 -->
+    <circle cx="200" cy="440" r="13"/>
+    <!-- row13 y=470 -->
+    <circle cx="200" cy="470" r="13"/><circle cx="260" cy="470" r="13"/><circle cx="290" cy="470" r="13"/>
+    <!-- row14 y=500 -->
+    <circle cx="200" cy="500" r="13"/><circle cx="320" cy="500" r="13"/>
+    <!-- row15 y=530 -->
+    <circle cx="200" cy="530" r="13"/><circle cx="320" cy="530" r="13"/>
+    <!-- row16 y=560 -->
+    <circle cx="200" cy="560" r="13"/><circle cx="320" cy="560" r="13"/>
+    <!-- row17 y=590 -->
+    <circle cx="200" cy="590" r="13"/><circle cx="230" cy="590" r="13"/><circle cx="260" cy="590" r="13"/><circle cx="290" cy="590" r="13"/><circle cx="320" cy="590" r="13"/>
+
+    <!-- O pattern (5x7):
+         #####,
+         #...#,
+         #...#,
+         #...#,
+         #...#,
+         #...#,
+         #####
+    -->
+    <!-- starts col10 => x 380 -->
+    <!-- row11 -->
+    <circle cx="380" cy="410" r="13"/><circle cx="410" cy="410" r="13"/><circle cx="440" cy="410" r="13"/><circle cx="470" cy="410" r="13"/><circle cx="500" cy="410" r="13"/>
+    <!-- row12 -->
+    <circle cx="380" cy="440" r="13"/><circle cx="500" cy="440" r="13"/>
+    <!-- row13 -->
+    <circle cx="380" cy="470" r="13"/><circle cx="500" cy="470" r="13"/>
+    <!-- row14 -->
+    <circle cx="380" cy="500" r="13"/><circle cx="500" cy="500" r="13"/>
+    <!-- row15 -->
+    <circle cx="380" cy="530" r="13"/><circle cx="500" cy="530" r="13"/>
+    <!-- row16 -->
+    <circle cx="380" cy="560" r="13"/><circle cx="500" cy="560" r="13"/>
+    <!-- row17 -->
+    <circle cx="380" cy="590" r="13"/><circle cx="410" cy="590" r="13"/><circle cx="440" cy="590" r="13"/><circle cx="470" cy="590" r="13"/><circle cx="500" cy="590" r="13"/>
+  </g>
+</svg>

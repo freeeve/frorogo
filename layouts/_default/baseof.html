@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ .Site.Params.description }}">
+  <link rel="icon" type="image/svg+xml" href="/logolight.svg">
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') {
+        document.documentElement.setAttribute('data-theme', t);
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="theme-toggle" role="group" aria-label="Theme">
+    <button type="button" data-theme-value="light" aria-pressed="false">Light</button>
+    <button type="button" data-theme-value="auto" aria-pressed="true">Auto</button>
+    <button type="button" data-theme-value="dark" aria-pressed="false">Dark</button>
+  </div>
+  {{ block "main" . }}{{ end }}
+  <script>
+    (function() {
+      var buttons = document.querySelectorAll('.theme-toggle button');
+      var stored = localStorage.getItem('theme') || 'auto';
+
+      /** Set the active button state and apply the theme. */
+      function apply(mode) {
+        buttons.forEach(function(btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-theme-value') === mode);
+        });
+        if (mode === 'auto') {
+          document.documentElement.removeAttribute('data-theme');
+        } else {
+          document.documentElement.setAttribute('data-theme', mode);
+        }
+        localStorage.setItem('theme', mode);
+        updateLogo(mode);
+      }
+
+      /** Resolve the effective theme (light or dark) for a given mode. */
+      function resolveTheme(mode) {
+        if (mode === 'light' || mode === 'dark') return mode;
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+
+      /** Swap the logo src to match the resolved theme. */
+      function updateLogo(mode) {
+        var img = document.querySelector('.logo img[data-logo-light]');
+        if (!img) return;
+        var theme = resolveTheme(mode);
+        img.src = theme === 'dark' ? img.getAttribute('data-logo-dark') : img.getAttribute('data-logo-light');
+      }
+
+      apply(stored);
+
+      buttons.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          apply(this.getAttribute('data-theme-value'));
+        });
+      });
+
+      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function() {
+        var current = localStorage.getItem('theme') || 'auto';
+        if (current === 'auto') updateLogo('auto');
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{{ define "main" }}
+<main>
+  <div class="container">
+    <div class="logo">
+      <img src="/logolight.svg"
+           data-logo-light="/logolight.svg"
+           data-logo-dark="/logodark.svg"
+           alt="Front Royal Go logo"
+           width="200" height="200">
+    </div>
+
+    <h1>Front Royal Go</h1>
+    <p class="tagline">A Go (baduk/weiqi) club in Front Royal, Virginia</p>
+
+    <div class="card">
+      <h2>Come Play</h2>
+      <p class="meeting-info">Tuesdays, 6:30 – 8:30 PM</p>
+      <p class="meeting-location">at <a href="https://maps.google.com/?q=Yamafuji,+241+Chester+St,+Front+Royal,+VA+22630" rel="noopener">Yamafuji</a></p>
+      <p class="meeting-note">All skill levels welcome — from complete beginners to experienced players.</p>
+      <p class="meeting-note">Don't forget to order some tea and/or sushi to support our hosts!</p>
+      <p class="meeting-note"><a href="https://discord.gg/bDVmfzPA4k" rel="noopener">Join us on Discord</a></p>
+    </div>
+
+    <section class="about">
+      <h2>What is Go?</h2>
+      <p>
+        Go is a strategy board game that originated in China over 4,000 years ago.
+        Two players take turns placing black and white stones on a 19×19 grid,
+        competing to surround the most territory. The rules are simple, but the
+        game offers extraordinary depth — more possible positions than there are
+        atoms in the observable universe.
+      </p>
+      <p>
+        Known as <em>baduk</em> in Korea and <em>weiqi</em> in China, Go is one of the
+        oldest games still played in its original form. It builds skills in
+        strategic thinking, pattern recognition, and patience.
+      </p>
+    </section>
+
+    <section class="links">
+      <h2>Resources</h2>
+      <ul>
+        <li><a href="https://www.youtube.com/watch?v=oZTdT8MQexk" rel="noopener">How to Play Go</a> — beginner tutorial on rules and gameplay</li>
+        <li><a href="https://www.youtube.com/watch?v=SEfs0Rz-PKI" rel="noopener">Scoring in Go</a> — how scoring works in the game of Go</li>
+        <li><a href="https://www.youtube.com/watch?v=WXuK6gekU1Y" rel="noopener">AlphaGo — The Movie (2017)</a> — award-winning documentary about DeepMind's match against Lee Sedol</li>
+        <li><a href="https://www.usgo.org/" rel="noopener">American Go Association</a> — the national organization for Go in the US</li>
+        <li><a href="https://online-go.com/" rel="noopener">OGS</a> — play Go online for free</li>
+        <li><a href="https://senseis.xmp.net/" rel="noopener">Sensei's Library</a> — a collaborative encyclopedia of Go</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>&copy; {{ now.Year }} Front Royal Go</p>
+    </footer>
+  </div>
+</main>
+{{ end }}

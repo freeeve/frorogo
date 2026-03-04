@@ -1,0 +1,8 @@
+baseURL = "https://frorogo.org/"
+languageCode = "en-us"
+title = "Front Royal Go"
+
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "A Go (baduk/weiqi) club in Front Royal, Virginia"
